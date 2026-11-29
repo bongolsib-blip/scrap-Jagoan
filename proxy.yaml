@@ -1,9 +1,9 @@
 proxies:
-  - name: fi8osp7m
+  - name: vglax6he
     server: 104.17.3.81
     port: 443
     type: vmess
-    uuid: d5a5fd0d-6b7e-462d-836f-f1d2a75b13e4
+    uuid: 2818c701-e1ca-4197-b869-f58f8f99c6bd
     alterId: 0
     cipher: auto
     tls: true
