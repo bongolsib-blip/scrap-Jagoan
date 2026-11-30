@@ -1,9 +1,9 @@
 proxies:
-  - name: vglax6he
+  - name: q3jjilqf
     server: 104.17.3.81
     port: 443
     type: vmess
-    uuid: 2818c701-e1ca-4197-b869-f58f8f99c6bd
+    uuid: c96222db-705d-4949-b40c-ed73e4ba19f7
     alterId: 0
     cipher: auto
     tls: true
