@@ -1,9 +1,9 @@
 proxies:
-  - name: q3jjilqf
+  - name: 8d5odd87
     server: 104.17.3.81
     port: 443
     type: vmess
-    uuid: c96222db-705d-4949-b40c-ed73e4ba19f7
+    uuid: 2a3b4bd5-1b7d-4481-87a7-d7486736874c
     alterId: 0
     cipher: auto
     tls: true
