@@ -1,9 +1,9 @@
 proxies:
-  - name: 8d5odd87
+  - name: 63xployv
     server: 104.17.3.81
     port: 443
     type: vmess
-    uuid: 2a3b4bd5-1b7d-4481-87a7-d7486736874c
+    uuid: 188a41e1-1061-4e98-92e9-8704847ebe42
     alterId: 0
     cipher: auto
     tls: true
