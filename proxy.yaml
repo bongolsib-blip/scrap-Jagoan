@@ -15,3 +15,19 @@ proxies:
       headers:
         Host: sgray.jagoanip.my.id
     udp: true
+  - name: tribngl212
+    server: 104.17.3.81
+    port: 443
+    type: vmess
+    uuid: b62f1e60-9cd6-48ec-bb30-20758eb039f1
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: true
+    servername: id3ray.jagoanip.my.id
+    network: ws
+    ws-opts:
+      path: /vvip
+      headers:
+        Host: id3ray.jagoanip.my.id
+    udp: true
