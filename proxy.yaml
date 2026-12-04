@@ -1,9 +1,9 @@
 proxies:
-  - name: 63xployv
+  - name: j1d7fejs
     server: 104.17.3.81
     port: 443
     type: vmess
-    uuid: 188a41e1-1061-4e98-92e9-8704847ebe42
+    uuid: cef91e75-fb50-4e4c-8d7b-57e39fa470a0
     alterId: 0
     cipher: auto
     tls: true
@@ -14,20 +14,4 @@ proxies:
       path: /vvip
       headers:
         Host: sgray.jagoanip.my.id
-    udp: true
-  - name: tribngl212
-    server: 104.17.3.81
-    port: 443
-    type: vmess
-    uuid: b62f1e60-9cd6-48ec-bb30-20758eb039f1
-    alterId: 0
-    cipher: auto
-    tls: true
-    skip-cert-verify: true
-    servername: id3ray.jagoanip.my.id
-    network: ws
-    ws-opts:
-      path: /vvip
-      headers:
-        Host: id3ray.jagoanip.my.id
     udp: true
