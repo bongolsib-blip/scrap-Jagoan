@@ -1,9 +1,9 @@
 proxies:
-  - name: j1d7fejs
+  - name: i3huhnoj
     server: 104.17.3.81
     port: 443
     type: vmess
-    uuid: cef91e75-fb50-4e4c-8d7b-57e39fa470a0
+    uuid: 9761d526-6a9a-4a9a-a64b-9e4d259ad0eb
     alterId: 0
     cipher: auto
     tls: true
@@ -14,20 +14,4 @@ proxies:
       path: /vvip
       headers:
         Host: sgray.jagoanip.my.id
-    udp: true
- - name: j1d7fejs
-    server: 104.17.3.81
-    port: 443
-    type: vmess
-    uuid: 9c159de9-8cf4-41c8-97fe-abc66b4b1599
-    alterId: 0
-    cipher: auto
-    tls: true
-    skip-cert-verify: true
-    servername: vpn8.nadiastore.web.id
-    network: ws
-    ws-opts:
-      path: /vmess
-      headers:
-        Host: vpn8.nadiastore.web.id
     udp: true
