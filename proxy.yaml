@@ -1,9 +1,9 @@
 proxies:
-  - name: i3huhnoj
+  - name: 9nuns0dn
     server: 104.17.3.81
     port: 443
     type: vmess
-    uuid: 9761d526-6a9a-4a9a-a64b-9e4d259ad0eb
+    uuid: f58e0106-fd00-4cae-b81b-4b08b714906d
     alterId: 0
     cipher: auto
     tls: true
