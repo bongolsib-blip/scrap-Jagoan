@@ -1,9 +1,9 @@
 proxies:
-  - name: 9nuns0dn
+  - name: a43yhrr3
     server: 104.17.3.81
     port: 443
     type: vmess
-    uuid: f58e0106-fd00-4cae-b81b-4b08b714906d
+    uuid: b036469e-6aa1-4911-994f-e0d546c88d2c
     alterId: 0
     cipher: auto
     tls: true
