@@ -1,9 +1,9 @@
 proxies:
-  - name: a43yhrr3
+  - name: vmpo5xvn
     server: 104.17.3.81
     port: 443
     type: vmess
-    uuid: b036469e-6aa1-4911-994f-e0d546c88d2c
+    uuid: 63ce9ff6-6ced-4768-8700-7db0722a4833
     alterId: 0
     cipher: auto
     tls: true
