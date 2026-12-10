@@ -1,9 +1,9 @@
 proxies:
-  - name: vmpo5xvn
+  - name: md9xtzsq
     server: 104.17.3.81
     port: 443
     type: vmess
-    uuid: 63ce9ff6-6ced-4768-8700-7db0722a4833
+    uuid: 183f1b7d-4b82-4e52-a63f-feb7c2ac6bb0
     alterId: 0
     cipher: auto
     tls: true
