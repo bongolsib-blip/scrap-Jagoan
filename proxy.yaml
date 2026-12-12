@@ -1,9 +1,9 @@
 proxies:
-  - name: md9xtzsq
+  - name: g7q0p7es
     server: 104.17.3.81
     port: 443
     type: vmess
-    uuid: 183f1b7d-4b82-4e52-a63f-feb7c2ac6bb0
+    uuid: 2bef1a96-f3ba-4d9b-9aa7-abf36f434b0c
     alterId: 0
     cipher: auto
     tls: true
