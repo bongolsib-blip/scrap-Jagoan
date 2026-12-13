@@ -1,9 +1,9 @@
 proxies:
-  - name: g7q0p7es
+  - name: ydccu6ff
     server: 104.17.3.81
     port: 443
     type: vmess
-    uuid: 2bef1a96-f3ba-4d9b-9aa7-abf36f434b0c
+    uuid: 92f6557e-bf07-430c-853f-19bf5ed6257e
     alterId: 0
     cipher: auto
     tls: true
