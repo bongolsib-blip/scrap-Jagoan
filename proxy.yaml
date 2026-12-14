@@ -1,9 +1,9 @@
 proxies:
-  - name: ydccu6ff
+  - name: ab7udt87
     server: 104.17.3.81
     port: 443
     type: vmess
-    uuid: 92f6557e-bf07-430c-853f-19bf5ed6257e
+    uuid: fa870c40-ab8b-46df-be4e-bb5e03040637
     alterId: 0
     cipher: auto
     tls: true
