@@ -1,9 +1,9 @@
 proxies:
-  - name: ab7udt87
+  - name: ih89lu7z
     server: 104.17.3.81
     port: 443
     type: vmess
-    uuid: fa870c40-ab8b-46df-be4e-bb5e03040637
+    uuid: 759d6a65-e1a0-4dd7-8035-a4c08b1b9cb0
     alterId: 0
     cipher: auto
     tls: true
